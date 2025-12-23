@@ -1,0 +1,14 @@
+LIBRARY pg_dbms_stats
+EXPORTS
+    _PG_init
+    _PG_fini
+    dbms_stats_array_recv
+    dbms_stats_import
+    dbms_stats_merge
+    dbms_stats_invalidate_relation_cache
+    dbms_stats_invalidate_column_cache
+    dbms_stats_is_system_schema
+    dbms_stats_is_system_catalog
+    dbms_stats_anyary_anyary
+    dbms_stats_type_is_analyzable
+    dbms_stats_anyarray_basetype
